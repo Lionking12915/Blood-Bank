@@ -1,0 +1,89 @@
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f6f8fa;
+}
+
+.sidebar {
+  min-width: 220px;
+  background: #222d3c;
+  color: #fff;
+  padding: 32px 0 0 0;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.04);
+  position: relative;
+}
+
+.sidebar h2 {
+  margin: 0 0 24px 32px;
+  font-size: 1.4rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar ul li {
+  margin: 0;
+}
+
+.sidebar ul li a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 32px;
+  font-size: 1.05rem;
+  border-left: 4px solid transparent;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a:active {
+  background: #31405c;
+  border-left: 4px solid #26b8fc;
+  color: #26b8fc;
+}
+
+.content {
+  flex: 1;
+  padding: 48px 32px;
+  background: #f6f8fa;
+}
+
+.content h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #222d3c;
+  margin-top: 0;
+}
+
+.content p {
+  font-size: 1.15rem;
+  color: #555;
+}
+
+
+@media (max-width: 600px) {
+  .dashboard {
+    flex-direction: column;
+  }
+  .sidebar {
+    min-width: 100vw;
+    padding: 20px 0 0 0;
+    box-shadow: none;
+  }
+  .sidebar h2 {
+    margin-left: 20px;
+  }
+  .sidebar ul li a {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+  .content {
+    padding: 24px 12px;
+  }
+}

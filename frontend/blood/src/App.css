@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: #fff;
+}
+
+.topnav {
+  background: #1e1e2f;
+  padding: 10px;
+  text-align: center;
+}
+
+.topnav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.topnav a:hover {
+  color: #ff4444;
+}
